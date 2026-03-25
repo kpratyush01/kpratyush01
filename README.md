@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Pratyush Kumar 👋
 
-<!--
-**kpratyush01/kpratyush01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI/ML) Student  
+💻 Interested in Web Development & IoT  
+🔧 Working on NodeMCU, RFID, Arduino Projects  
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- C / C++
+- Python
+- Arduino
+- HTML, CSS, JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- RFID Attendance System (NodeMCU + Google Sheets)
+- Fraud Detection Project
+
+## 📫 Connect with me
+- Email: pratyush28349@gmail.com
